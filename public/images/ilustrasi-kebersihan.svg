@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Kebersihan dan Monitoring Sampah">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9f7ef"/>
+      <stop offset="100%" stop-color="#f8fdf9"/>
+    </linearGradient>
+    <linearGradient id="hillGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20a066"/>
+      <stop offset="100%" stop-color="#198754"/>
+    </linearGradient>
+    <linearGradient id="phoneGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="640" height="480" rx="24" fill="url(#skyGrad)"/>
+
+  <!-- Decorative circles / sun -->
+  <circle cx="520" cy="86" r="36" fill="#fde68a" opacity="0.85"/>
+  <circle cx="520" cy="86" r="52" fill="#fde68a" opacity="0.25"/>
+
+  <!-- Soft clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="140" cy="95" rx="44" ry="18"/>
+    <ellipse cx="165" cy="85" rx="28" ry="18"/>
+    <ellipse cx="118" cy="90" rx="24" ry="14"/>
+    <ellipse cx="385" cy="72" rx="38" ry="14"/>
+    <ellipse cx="408" cy="64" rx="24" ry="14"/>
+  </g>
+
+  <!-- Clean City Skyline Silhouette -->
+  <g fill="#cbe8d6">
+    <rect x="64" y="180" width="46" height="150" rx="4"/>
+    <rect x="118" y="145" width="54" height="185" rx="4"/>
+    <rect x="180" y="195" width="40" height="135" rx="4"/>
+    <rect x="445" y="170" width="50" height="160" rx="4"/>
+    <rect x="504" y="135" width="60" height="195" rx="4"/>
+  </g>
+  <!-- Building windows -->
+  <g fill="#e9f7ef" opacity="0.9">
+    <rect x="128" y="160" width="12" height="14" rx="2"/>
+    <rect x="148" y="160" width="12" height="14" rx="2"/>
+    <rect x="128" y="185" width="12" height="14" rx="2"/>
+    <rect x="148" y="185" width="12" height="14" rx="2"/>
+    <rect x="516" y="152" width="14" height="16" rx="2"/>
+    <rect x="538" y="152" width="14" height="16" rx="2"/>
+    <rect x="516" y="180" width="14" height="16" rx="2"/>
+    <rect x="538" y="180" width="14" height="16" rx="2"/>
+  </g>
+
+  <!-- Rolling Green Ground -->
+  <path d="M0 345 Q160 300 320 330 T640 315 L640 480 L0 480 Z" fill="#d1fae5"/>
+  <path d="M0 375 Q190 335 360 368 T640 355 L640 480 L0 480 Z" fill="url(#hillGrad)"/>
+
+  <!-- Trees -->
+  <g>
+    <rect x="86" y="310" width="10" height="46" rx="4" fill="#7c5338"/>
+    <circle cx="91" cy="290" r="32" fill="#22c55e"/>
+    <circle cx="72" cy="300" r="22" fill="#16a34a"/>
+    <circle cx="110" cy="300" r="22" fill="#16a34a"/>
+
+    <rect x="542" y="302" width="10" height="50" rx="4" fill="#7c5338"/>
+    <circle cx="547" cy="280" r="34" fill="#22c55e"/>
+    <circle cx="527" cy="292" r="22" fill="#16a34a"/>
+    <circle cx="567" cy="292" r="22" fill="#16a34a"/>
+  </g>
+
+  <!-- Smartphone with GPS Map & Pin -->
+  <g transform="translate(220, 112)">
+    <!-- Phone Shadow -->
+    <rect x="8" y="12" width="196" height="286" rx="28" fill="#0f172a" opacity="0.14"/>
+    <!-- Phone Body -->
+    <rect x="0" y="0" width="196" height="286" rx="26" fill="url(#phoneGrad)"/>
+    <!-- Phone Screen -->
+    <rect x="10" y="14" width="176" height="258" rx="18" fill="#ffffff"/>
+    <!-- Speaker Notch -->
+    <rect x="72" y="20" width="52" height="6" rx="3" fill="#e2e8f0"/>
+
+    <!-- Map Area on Screen -->
+    <rect x="22" y="38" width="152" height="148" rx="12" fill="#ecfdf5"/>
+    <!-- Map Roads -->
+    <path d="M22 86 L174 86 M22 134 L174 134 M74 38 L74 186 M128 38 L128 186" stroke="#a7f3d0" stroke-width="5"/>
+    <path d="M22 152 Q95 100 174 62" stroke="#6ee7b7" stroke-width="4" fill="none"/>
+
+    <!-- GPS Pulse & Pin -->
+    <circle cx="98" cy="108" r="26" fill="#198754" opacity="0.18"/>
+    <circle cx="98" cy="108" r="16" fill="#198754" opacity="0.30"/>
+    <path d="M98 66 C83 66 72 78 72 92 C72 110 98 134 98 134 C98 134 124 110 124 92 C124 78 113 66 98 66 Z" fill="#198754"/>
+    <circle cx="98" cy="91" r="10" fill="#ffffff"/>
+
+    <!-- Report Status Card on Screen -->
+    <rect x="22" y="198" width="152" height="58" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="44" cy="227" r="12" fill="#198754"/>
+    <path d="M38 227 L42 231 L50 223" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="64" y="216" width="90" height="8" rx="4" fill="#334155"/>
+    <rect x="64" y="230" width="64" height="6" rx="3" fill="#94a3b8"/>
+  </g>
+
+  <!-- Recycling & Waste Bins -->
+  <g transform="translate(115, 326)">
+    <!-- Green Bin -->
+    <rect x="0" y="18" width="46" height="64" rx="6" fill="#15803d"/>
+    <rect x="-4" y="10" width="54" height="10" rx="4" fill="#166534"/>
+    <rect x="14" y="4" width="18" height="6" rx="3" fill="#166534"/>
+    <circle cx="23" cy="50" r="10" fill="#bbf7d0" opacity="0.9"/>
+    <path d="M18 50 L23 44 L28 50 M20 54 L26 54" stroke="#15803d" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Blue Bin -->
+    <rect x="54" y="22" width="44" height="60" rx="6" fill="#0284c7"/>
+    <rect x="50" y="14" width="52" height="10" rx="4" fill="#0369a1"/>
+    <rect x="68" y="8" width="16" height="6" rx="3" fill="#0369a1"/>
+    <circle cx="76" cy="52" r="9" fill="#bae6fd" opacity="0.9"/>
+  </g>
+
+  <!-- Friendly Citizen / Volunteer -->
+  <g transform="translate(432, 268)">
+    <!-- Shadow -->
+    <ellipse cx="32" cy="144" rx="28" ry="7" fill="#0f5132" opacity="0.3"/>
+    <!-- Legs -->
+    <rect x="20" y="96" width="10" height="44" rx="5" fill="#1e293b"/>
+    <rect x="34" y="96" width="10" height="44" rx="5" fill="#1e293b"/>
+    <!-- Torso -->
+    <rect x="16" y="46" width="32" height="54" rx="12" fill="#ffffff"/>
+    <!-- Green Vest -->
+    <path d="M20 46 L28 46 L28 96 L18 96 Z" fill="#16a34a"/>
+    <path d="M36 46 L44 46 L46 96 L36 96 Z" fill="#16a34a"/>
+    <!-- Arm waving / holding bag -->
+    <path d="M16 56 L-2 72" stroke="#fcd3b8" stroke-width="9" stroke-linecap="round"/>
+    <path d="M46 56 L62 42" stroke="#fcd3b8" stroke-width="9" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="32" cy="28" r="15" fill="#fcd3b8"/>
+    <path d="M17 26 C17 14 47 14 47 26 C44 18 20 18 17 26 Z" fill="#1e293b"/>
+    <!-- Trash bag in hand -->
+    <path d="M-10 76 C-16 80 -18 96 -6 100 C6 102 10 90 4 78 Z" fill="#14532d"/>
+  </g>
+</svg>
